@@ -1,0 +1,31 @@
+.footer {
+  background: #1a1a2e;
+  border-top: 1px solid #2a2a4a;
+  padding: 2.5rem 2rem;
+  text-align: center;
+}
+
+.footer-inner {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.footer-brand {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #e94560;
+  margin: 0;
+}
+
+.footer-text {
+  color: #888;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.footer-copy {
+  color: #555;
+  font-size: 0.8rem;
+  margin: 0;
+}

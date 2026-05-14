@@ -1,0 +1,96 @@
+.features-section {
+  padding: 5rem 2rem;
+  background: #16213e;
+  text-align: center;
+}
+
+.section-title {
+  font-size: 2rem;
+  color: #fff;
+  margin-bottom: 0.5rem;
+}
+
+.section-subtitle {
+  color: #888;
+  margin-bottom: 3rem;
+  font-size: 0.95rem;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 1.5rem;
+  max-width: 960px;
+  margin: 0 auto;
+}
+
+.feature-card {
+  background: #1a1a2e;
+  border: 1px solid #2a2a4a;
+  border-radius: 12px;
+  padding: 2rem 1.5rem;
+  cursor: pointer;
+  perspective: 600px;
+  position: relative;
+  min-height: 180px;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.feature-card:hover {
+  border-color: #e94560;
+  box-shadow: 0 4px 20px rgba(233, 69, 96, 0.2);
+}
+
+.card-front,
+.card-back {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.75rem;
+  padding: 1.5rem;
+  border-radius: 12px;
+  backface-visibility: hidden;
+  transition: opacity 0.3s;
+}
+
+.card-back {
+  opacity: 0;
+  pointer-events: none;
+  background: #e94560;
+  color: #fff;
+}
+
+.feature-card.flipped .card-front {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.feature-card.flipped .card-back {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.card-icon {
+  font-size: 2.5rem;
+}
+
+.feature-card h3 {
+  color: #fff;
+  font-size: 1.1rem;
+  margin: 0;
+}
+
+.card-hint {
+  font-size: 0.75rem;
+  color: rgba(255, 255, 255, 0.5);
+  margin: 0;
+}
+
+.card-back p:first-of-type {
+  font-size: 0.9rem;
+  line-height: 1.6;
+  margin: 0;
+}
